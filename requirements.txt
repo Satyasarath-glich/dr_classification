@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+bitsandbytes
+scikit-learn
+opencv-python
+timm
+pandas
+numpy
+tqdm
+matplotlib
+seaborn
+accelerate
